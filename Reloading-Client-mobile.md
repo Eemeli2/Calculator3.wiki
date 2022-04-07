@@ -3,6 +3,7 @@
 ### Important functions the user sees inside of the app have been marked bold
 
 First we open the app and look at the options we have. Currently we can choose from either:
+
 **1. Bullet Page
 2. Caliber Page
 3. Manufacturer Page
