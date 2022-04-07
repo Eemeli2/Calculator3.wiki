@@ -18,9 +18,13 @@ Let's try Inserting a bullet, as it is the first option we see. inserting the bu
 the name of the manufacturer of the bullet, the bullet's diameter, the bullet's mass and the actual name of the bullet.
  
 After we have given the Insert function all the information it needs for example:
+
 Manufacturer: Speer
+
 Diameter: .308 inches
+
 Mass: 150 grain
+
 
 Now, the bullet has all it needs to create a new bullet. This bullet and its information (manufacturer, etc.) will be added to the list of bullets in the database. After that, by clicking on GetAll, you will be presented with all the bullets and their information you've inserted so far.
 
