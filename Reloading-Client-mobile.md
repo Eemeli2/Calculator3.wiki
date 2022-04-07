@@ -40,7 +40,11 @@ This page of the app seems to work the exact same way as the previous one, excep
 
 ### Issues with this:
 1. From a user perspective, it can seem useless to insert diameter twice on 2 diffrent pages for basically the same result.
+
 2. The user will most likely open the Bullet Page first, as its first in the list. When users open the page, they might not yet know the contents of
 the other pages, and knowing what manufacturer has to do with a bullet, might not seem obvious.
+
 3. The number of pages could be cut down to be more compact and informative. For example, it might be better if Bullet Page has only functions for Bullet, Not for diameters or manufacturers, those should belong on their own pages and not have repetition.
-4. Only a minor issue as its part of the functions of the app, but users cannot use any of the Get functions before they have first inserted something in the app.
+ - Clarification: If Measurement Page has a option to insert a new diameter, there is no need for Caliber Page or for Bullet Page to also insert a new diameter.
+
+4. Only a minor issue since it's a part of the functions of the app, but users cannot use any of the Get functions before they have first inserted something in the app.
