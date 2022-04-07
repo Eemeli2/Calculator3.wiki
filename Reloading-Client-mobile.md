@@ -3,10 +3,10 @@
 ### Important functions the user sees inside of the app have been marked bold
 
 First we open the app and look at the options we have. Currently we can choose from either:
-**1. Bullet Page**
-**2. Caliber Page**
-**3. Manufacturer Page**
-**4. Measurement Page**
+**1. Bullet Page
+2. Caliber Page
+3. Manufacturer Page
+4. Measurement Page**
 
 Let's open Bullet Page to see what it does, as its the first page we see. Theres options to either:
 1. Insert a bullet **(Insert)**
