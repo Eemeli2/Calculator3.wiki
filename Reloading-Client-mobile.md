@@ -1,4 +1,4 @@
-Reloading Mobile Client wiki
+# Reloading Mobile Client wiki
 
 
 First we open the app and look at the options we have. Currently we can choose from either:
@@ -29,7 +29,7 @@ If we want to try another page after this, lets say caliber page, as its the nex
 
 This page of the app seems to work the exact same way as the previous one, except that inserting a caliber only requires you to insert the diameter, unlike inserting a bullet, which requires a plethora of other information.
 
-Issues with this:
+## Issues with this:
 1. From a user perspective, it can seem useless to insert diameter twice on 2 diffrent pages for basically the same result.
 2. The user will most likely open the Bullet Page first, as its first in the list. When users open the page, they might not yet know the contents of
 the other pages, and knowing what manufacturer has to do with a bullet, might not seem obvious.
